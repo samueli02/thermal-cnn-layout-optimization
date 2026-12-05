@@ -156,7 +156,7 @@ Windows 64비트 / Python 3.12.13 / NumPy 2.4.6 / SciPy 1.18.0 / PyTorch 2.15.0+
 
 프로그램 구현, 실제 수치 검증, 계획서, 발표자료, 대본을 포함합니다. 발표 영상은 이 묶음에 포함하지 않았습니다.
 
-[제출 파일 다운로드](https://github.com/samueli02/thermal-cnn-layout-optimization/releases/latest)에서 `TP_2023110299_김사무엘.zip`을 받을 수 있습니다. 저장소는 소스와 문서, 데이터, 학습 모델 및 결과를 포함하며 실행본은 Releases에서 별도로 제공합니다.
+[제출 파일 다운로드](https://github.com/samueli02/thermal-cnn-layout-optimization/releases/latest)에서 `TP_2023110299_KimSamuel.zip`을 받을 수 있습니다. GitHub 첨부파일은 영문 이름을 사용하므로 제출 전 파일명을 `TP_2023110299_김사무엘.zip`으로 바꾸세요. 저장소는 소스와 문서, 데이터, 학습 모델 및 결과를 포함하며 실행본은 Releases에서 별도로 제공합니다.
 
 - GitHub 저장소 URL: https://github.com/samueli02/thermal-cnn-layout-optimization
 - `slides/발표자료_2023110299_김사무엘.pptx`: 편집 가능한 12장 발표자료. 같은 내용의 Word와 제출 형식의 `slides/발표자료.pdf`도 함께 제공합니다.
