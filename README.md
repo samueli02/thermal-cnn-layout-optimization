@@ -144,13 +144,13 @@ Windows 64비트 / Python 3.12.13 / NumPy 2.4.6 / SciPy 1.18.0 / PyTorch 2.15.0+
 
 ## 참고 출처
 
-1. 소프트웨어랩(EE370) 2026학년도 2학기 Term Project 안내자료 및 제공 계획서 양식.
+1. 소프트웨어랩(EE370) 3강 Integration and differentiation, 8강 CNN
 2. Zhao et al. Physics-informed Convolutional Neural Networks for Temperature Field Prediction of Heat Source Layout without Labeled Data. https://arxiv.org/abs/2109.12482
 3. HSLD 공식 자료(문제 구성 참고): https://shendu-sw.github.io/dataset/p/dataset1-set.html
 4. PyTorch Conv2d: https://docs.pytorch.org/docs/stable/generated/torch.nn.Conv2d.html
 5. SciPy SLSQP: https://docs.scipy.org/doc/scipy/reference/optimize.minimize-slsqp.html
 
-외부 저장소 코드를 복사하지 않고 이 프로젝트의 소스와 생성기를 작성했습니다. 실제 열해석 결과를 정답으로 하는 지도학습을 사용하므로, 참고 논문의 무라벨 물리 기반 학습을 재현했다고 주장하지 않습니다.
+외부 저장소 코드를 복사하지 않고 이 프로젝트의 소스와 생성기를 작성했습니다. 
 
 ## 포함 파일과 공개 상태
 
@@ -159,7 +159,3 @@ Windows 64비트 / Python 3.12.13 / NumPy 2.4.6 / SciPy 1.18.0 / PyTorch 2.15.0+
 [제출 파일 다운로드](https://github.com/samueli02/thermal-cnn-layout-optimization/releases/latest)에서 `TP_2023110299_KimSamuel.zip`을 받을 수 있습니다. GitHub 첨부파일은 영문 이름을 사용하므로 제출 전 파일명을 `TP_2023110299_김사무엘.zip`으로 바꾸세요. 저장소는 소스와 문서, 데이터, 학습 모델 및 결과를 포함하며 실행본은 Releases에서 별도로 제공합니다.
 
 - GitHub 저장소 URL: https://github.com/samueli02/thermal-cnn-layout-optimization
-- `slides/발표자료_2023110299_김사무엘.pptx`: 편집 가능한 12장 발표자료. 같은 내용의 Word와 제출 형식의 `slides/발표자료.pdf`도 함께 제공합니다.
-- `video/발표대본_2023110299_김사무엘.docx` 및 `video/script.txt`: 슬라이드별 대본. 시연40초를 포함한 목표5분 대본입니다.
-- 발표 영상 파일은 미포함입니다.
-- 제출 ZIP에는 안내서에 따라 `src/` 소스코드를 넣고 실행파일·빌드폴더는 제외합니다. 편의용 Windows 실행본은 별도로 제공합니다.
