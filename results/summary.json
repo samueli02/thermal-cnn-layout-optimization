@@ -1,0 +1,328 @@
+{
+  "model": "Small U-Net CNN",
+  "data_source": "Locally generated synthetic finite-volume heat-conduction data; NOT HSLD or measured PCB data",
+  "config": {
+    "size_m": 0.1,
+    "conductivity": 15.0,
+    "thickness_m": 0.002,
+    "convection": 8.0,
+    "ambient_c": 25.0,
+    "sigma_fraction": 0.045,
+    "margin": 0.12,
+    "min_distance": 0.2
+  },
+  "split_counts": {
+    "train": 1600,
+    "validation": 200,
+    "test": 200
+  },
+  "training": {
+    "best_epoch": 99,
+    "val_rmse_k": 0.6610884796828032,
+    "epochs": 100,
+    "training_seconds": 171.50993170007132,
+    "seed": 42,
+    "config": {
+      "size_m": 0.1,
+      "conductivity": 15.0,
+      "thickness_m": 0.002,
+      "convection": 8.0,
+      "ambient_c": 25.0,
+      "sigma_fraction": 0.045,
+      "margin": 0.12,
+      "min_distance": 0.2
+    },
+    "q_scale": 10000.0,
+    "t_scale": 50.0
+  },
+  "test": {
+    "count": 200,
+    "rmse_k": 0.6596407294273376,
+    "mae_k": 0.4930785000324249,
+    "r2_field": 0.9976779818534851,
+    "peak_mae_k": 0.5200036764144897,
+    "baseline_mean_map_rmse_k": 8.488905906677246,
+    "r2_peak": 0.9959765672683716
+  },
+  "gradient_check": {
+    "relative_l2_error": 1.3789210057713081e-10,
+    "autograd": [
+      63.32394176593871,
+      -0.7522467370585597,
+      -18.403277962439383,
+      17.11965757457303,
+      23.000732597101628,
+      -9.723554217234492,
+      -2.3807497886281617,
+      -22.670062077618162
+    ],
+    "central_difference": [
+      63.323941763115954,
+      -0.7522467377896191,
+      -18.40327795576968,
+      17.119657574227176,
+      23.000732593203566,
+      -9.723554217799801,
+      -2.3807497910866005,
+      -22.670062083562925
+    ]
+  },
+  "demo_optimization": {
+    "grid": 96,
+    "initial_peak_c": 83.75262449399911,
+    "optimized_peak_c": 51.60240116219863,
+    "reduction_k": 32.150223331800476,
+    "rise_reduction_percent": 54.72133986982019
+  },
+  "additional_cases": [
+    {
+      "case": 0,
+      "initial_positions": [
+        [
+          0.39125587048777594,
+          0.7751183591839547
+        ],
+        [
+          0.2714120861811279,
+          0.28083860693725893
+        ],
+        [
+          0.7790212283476562,
+          0.4957202367653377
+        ],
+        [
+          0.8792135997670133,
+          0.16542963486099152
+        ]
+      ],
+      "positions": [
+        [
+          0.12000000000505588,
+          0.5497095387494875
+        ],
+        [
+          0.1200000000009825,
+          0.25774618652431025
+        ],
+        [
+          0.12000000000017494,
+          0.7929473283925031
+        ],
+        [
+          0.7422095092176408,
+          0.5344121193488318
+        ]
+      ],
+      "optimizer_success": true,
+      "verified_improvement": true,
+      "grid": 96,
+      "initial_peak_c": 76.65791909621696,
+      "optimized_peak_c": 51.79214334395796,
+      "reduction_k": 24.865775752258997,
+      "rise_reduction_percent": 48.13545761675867
+    },
+    {
+      "case": 1,
+      "initial_positions": [
+        [
+          0.48985044355534113,
+          0.6425417894883249
+        ],
+        [
+          0.35485077656452824,
+          0.4910396571889953
+        ],
+        [
+          0.8164647786697584,
+          0.3318580490269022
+        ],
+        [
+          0.8614570630517301,
+          0.1339973371253891
+        ]
+      ],
+      "positions": [
+        [
+          0.12000000010534467,
+          0.6727813716791265
+        ],
+        [
+          0.12000000001648206,
+          0.40085916930248716
+        ],
+        [
+          0.6281028316244792,
+          0.5215958362211887
+        ],
+        [
+          0.1200000000885841,
+          0.1367035339683603
+        ]
+      ],
+      "optimizer_success": true,
+      "verified_improvement": true,
+      "grid": 96,
+      "initial_peak_c": 85.3786960564801,
+      "optimized_peak_c": 54.294597707575,
+      "reduction_k": 31.084098348905094,
+      "rise_reduction_percent": 51.48189738948332
+    },
+    {
+      "case": 2,
+      "initial_positions": [
+        [
+          0.8326886916192765,
+          0.6513897703589774
+        ],
+        [
+          0.5733689237875998,
+          0.8398837415569643
+        ],
+        [
+          0.8485333695226562,
+          0.1798794786177808
+        ],
+        [
+          0.511785958135624,
+          0.1782441336899478
+        ]
+      ],
+      "positions": [
+        [
+          0.12000000002520897,
+          0.458071124944141
+        ],
+        [
+          0.12,
+          0.7421261465787594
+        ],
+        [
+          0.6337382398653122,
+          0.4577010041750943
+        ],
+        [
+          0.12000000012034183,
+          0.18915222677454988
+        ]
+      ],
+      "optimizer_success": false,
+      "verified_improvement": true,
+      "grid": 96,
+      "initial_peak_c": 101.05777068921057,
+      "optimized_peak_c": 54.447766999718866,
+      "reduction_k": 46.610003689491705,
+      "rise_reduction_percent": 61.282369003360394,
+      "optimizer_message": "Iteration limit reached"
+    },
+    {
+      "case": 3,
+      "initial_positions": [
+        [
+          0.7254219707428733,
+          0.4516857023204335
+        ],
+        [
+          0.23763847996821047,
+          0.8283989435282114
+        ],
+        [
+          0.13859763403235006,
+          0.3861880347263671
+        ],
+        [
+          0.5631072431316231,
+          0.7496633922781101
+        ]
+      ],
+      "positions": [
+        [
+          0.12000000229213668,
+          0.45839853199710656
+        ],
+        [
+          0.12000000515587518,
+          0.7431105169359118
+        ],
+        [
+          0.12000000061129099,
+          0.20089343436255044
+        ],
+        [
+          0.7421633978639217,
+          0.534420920688892
+        ]
+      ],
+      "optimizer_success": true,
+      "verified_improvement": true,
+      "grid": 96,
+      "initial_peak_c": 79.63262808860334,
+      "optimized_peak_c": 51.807731912684346,
+      "reduction_k": 27.824896175918994,
+      "rise_reduction_percent": 50.93091280688987
+    },
+    {
+      "case": 4,
+      "initial_positions": [
+        [
+          0.8570685069454564,
+          0.16227136891313754
+        ],
+        [
+          0.6677941114374272,
+          0.5862475207774721
+        ],
+        [
+          0.6376983725544976,
+          0.32858450709804277
+        ],
+        [
+          0.13199298186643188,
+          0.22034939290159444
+        ]
+      ],
+      "positions": [
+        [
+          0.12000000003156644,
+          0.3723808403737117
+        ],
+        [
+          0.12000000000587864,
+          0.7723808403868935
+        ],
+        [
+          0.12000000000686495,
+          0.5723808403792346
+        ],
+        [
+          0.12000000006426832,
+          0.14654489621632383
+        ]
+      ],
+      "optimizer_success": true,
+      "verified_improvement": true,
+      "grid": 96,
+      "initial_peak_c": 109.24021585236406,
+      "optimized_peak_c": 52.54153578457059,
+      "reduction_k": 56.69868006779347,
+      "rise_reduction_percent": 67.30595297519328
+    }
+  ],
+  "timing": {
+    "cnn_ms": 0.9318839991465211,
+    "factorized_solver_ms": 0.06057300139218569
+  },
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "torch": "2.15.0+cpu",
+    "matplotlib": "3.10.9"
+  },
+  "limitations": [
+    "Synthetic fixed-material 2D steady-state model",
+    "Gaussian heat-source footprint, not detailed chip geometry",
+    "No guarantee of global optimum",
+    "CNN timing includes inference only; training and data generation are separate",
+    "Fine-grid recalculation is numerical verification, not experimental validation"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "zero_source_error_k": 0.0,
+  "power_integral_error_w": 8.881784197001252e-16,
+  "independent_cg_max_error_k": 3.065281362069072e-11,
+  "energy_balance": {
+    "input_w": 5.299999999999999,
+    "convection_w": 2.9052402975812983,
+    "sink_w": 2.3947597024187286,
+    "relative_error": 5.278796268029047e-15
+  },
+  "manufactured_solution": [
+    {
+      "n": 16,
+      "rmse_k": 0.0014173844246983766
+    },
+    {
+      "n": 32,
+      "rmse_k": 0.0003539355278852174
+    },
+    {
+      "n": 64,
+      "rmse_k": 8.845824605076818e-05
+    }
+  ]
+}
