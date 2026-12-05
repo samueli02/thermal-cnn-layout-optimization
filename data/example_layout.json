@@ -1,0 +1,36 @@
+{
+  "positions_fraction": [
+    [
+      0.39,
+      0.39
+    ],
+    [
+      0.63,
+      0.39
+    ],
+    [
+      0.39,
+      0.63
+    ],
+    [
+      0.63,
+      0.63
+    ]
+  ],
+  "powers_w": [
+    2.0,
+    1.5,
+    1.0,
+    0.8
+  ],
+  "config": {
+    "size_m": 0.1,
+    "conductivity": 15.0,
+    "thickness_m": 0.002,
+    "convection": 8.0,
+    "ambient_c": 25.0,
+    "sigma_fraction": 0.045,
+    "margin": 0.12,
+    "min_distance": 0.2
+  }
+}

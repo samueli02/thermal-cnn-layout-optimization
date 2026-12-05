@@ -1,0 +1,21 @@
+{
+  "source": "Locally generated synthetic finite-volume heat-conduction data; NOT HSLD or measured PCB data",
+  "seed": 42,
+  "grid": 32,
+  "split_counts": {
+    "train": 1600,
+    "validation": 200,
+    "test": 200
+  },
+  "sha256": "59ae8431da0721d16a9535638916ccf8784aa6ed4a551547e4d12552138d25df",
+  "config": {
+    "size_m": 0.1,
+    "conductivity": 15.0,
+    "thickness_m": 0.002,
+    "convection": 8.0,
+    "ambient_c": 25.0,
+    "sigma_fraction": 0.045,
+    "margin": 0.12,
+    "min_distance": 0.2
+  }
+}
