@@ -14,7 +14,7 @@ GitHub 저장소: https://github.com/samueli02/thermal-cnn-layout-optimization
 - 25°C 주변온도 대비 최대 온도 상승량 **54.72% 감소**. 섭씨 온도 자체의 감소율과 다릅니다.
 - 추가 초기 배치 5개 모두 정밀 계산에서 개선됐습니다. 이 중 1개는 최적화기의 수렴 성공 상태가 아니므로 전역 최적이나 완전 수렴으로 표현하지 않습니다.
 
- HSLD와 관련 논문은 문제 구성과 방법의 참고자료입니다.
+**데이터는 직접 생성한 가상 기판의 시뮬레이션 데이터입니다. HSLD 원본이나 실제 PCB 측정 데이터로 학습한 결과가 아닙니다.** HSLD와 관련 논문은 문제 구성과 방법의 참고자료입니다.
 
 ## 실행 방법
 
@@ -136,7 +136,7 @@ CNN 예측을 이용한 배치 개선은 확인했지만 전역 최적을 보장
 
 ## AI 활용 내역
 
-ChatGPT Codex를 물리 모델과 실험 설계 검토, Python 코드 초안·오류 수정, 문서 작성에 사용했습니다. 실행 중 Windows 수치 라이브러리 충돌을 발견해 프로젝트 전용 pip 패키지 환경으로 수정했습니다. 코드의 타당성은 해석해 수렴, 열수지, 별도 CG, 자동미분/차분 일치, 미사용 시험 배치, 정밀 격자, GUI 실행 검사를 통해 확인했습니다. 
+ChatGPT Codex를 물리 모델과 실험 설계 검토, Python 코드 초안, Gemini로 오타 검증을 수행하였습니다 . 실행 중 Windows 수치 라이브러리 충돌을 발견해 프로젝트 전용 pip 패키지 환경으로 수정했습니다. 코드의 타당성은 해석해 수렴, 열수지, 별도 CG, 자동미분/차분 일치, 미사용 시험 배치, 정밀 격자, GUI 실행 검사를 통해 확인했습니다. 
 
 ## 개발 환경
 
@@ -150,12 +150,10 @@ Windows 64비트 / Python 3.12.13 / NumPy 2.4.6 / SciPy 1.18.0 / PyTorch 2.15.0+
 4. PyTorch Conv2d: https://docs.pytorch.org/docs/stable/generated/torch.nn.Conv2d.html
 5. SciPy SLSQP: https://docs.scipy.org/doc/scipy/reference/optimize.minimize-slsqp.html
 
-외부 저장소 코드를 복사하지 않고 이 프로젝트의 소스와 생성기를 작성했습니다. 
+외부 저장소 코드를 복사하지 않고 이 프로젝트의 소스와 생성기를 작성했습니다. 실제 열해석 결과를 정답으로 하는 지도학습을 사용하므로, 참고 논문의 무라벨 물리 기반 학습을 재현했다고 주장하지 않습니다.
 
 ## 포함 파일과 공개 상태
 
-프로그램 구현, 실제 수치 검증, 계획서, 발표자료, 대본을 포함합니다. 발표 영상은 이 묶음에 포함하지 않았습니다.
-
-[제출 파일 다운로드](https://github.com/samueli02/thermal-cnn-layout-optimization/releases/latest)에서 `TP_2023110299_KimSamuel.zip`을 받을 수 있습니다. GitHub 첨부파일은 영문 이름을 사용하므로 제출 전 파일명을 `TP_2023110299_김사무엘.zip`으로 바꾸세요. 저장소는 소스와 문서, 데이터, 학습 모델 및 결과를 포함하며 실행본은 Releases에서 별도로 제공합니다.
+프로그램 구현, 실제 수치 검증, 계획서, 발표자료, 대본을 포함합니다. 발표 영상은 `video/발표영상.mp4`에 포함되어 있습니다. 
 
 - GitHub 저장소 URL: https://github.com/samueli02/thermal-cnn-layout-optimization
